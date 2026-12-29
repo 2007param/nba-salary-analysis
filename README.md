@@ -13,13 +13,13 @@ Notebook: [`NBA_Salaries.ipynb`](NBA_Salaries.ipynb)
 ## Main results
 - Points per game had the strongest correlation with salary of the stats tested (r = 0.75)
 - The points-only regression had an RMSE of about $8.9 million, so scoring leaves a lot unexplained
-- Players 25 and younger were paid about $6.4 million less relative to their scoring
+- Players 25 and younger were paid about $6.4 million less relative to their scoring (permutation test p ≈ 0.001; 95% bootstrap CI $4.7 to $8.1 million)
 
 ## Tools
 Python, babypandas, NumPy, Matplotlib, Google Colab
 
 ## Running it
-The notebook asks you to upload two files, `nba_stats.csv` and `nba_salaries.csv`. They are not included in this repo.
+The notebook asks you to upload two files. Use [`nba_stats.csv`](nba_stats.csv) and [`nba_salaries.csv`](nba_salaries.csv) from this repo.
 
 ## Limitations
 The model ignores defense, injuries and contract type, covers one season, and measures error on the same data it was fit to. The data comes from unofficial sources. Correlation is not causation.
