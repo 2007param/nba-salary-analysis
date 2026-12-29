@@ -1,0 +1,25 @@
+# NBA Salary Analysis
+
+Are NBA players paid fairly for their performance? A Python notebook looking at 2025-26 salaries against player stats.
+
+Notebook: [`NBA_Salaries.ipynb`](NBA_Salaries.ipynb)
+
+## What it does
+- Merges player stats with salaries and keeps players with 20+ games (397 players)
+- Compares how strongly points, rebounds, assists, minutes and age track salary
+- Fits a regression of salary on points per game and looks at the residuals
+- Uses a permutation test and a bootstrap to compare younger (25 and under) and older players
+
+## Main results
+- Points per game had the strongest correlation with salary of the stats tested (r = 0.75)
+- The points-only regression had an RMSE of about $8.9 million, so scoring leaves a lot unexplained
+- Players 25 and younger were paid about $6.4 million less relative to their scoring
+
+## Tools
+Python, babypandas, NumPy, Matplotlib, Google Colab
+
+## Running it
+The notebook asks you to upload two files, `nba_stats.csv` and `nba_salaries.csv`. They are not included in this repo.
+
+## Limitations
+The model ignores defense, injuries and contract type, covers one season, and measures error on the same data it was fit to. The data comes from unofficial sources. Correlation is not causation.
