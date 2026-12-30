@@ -14,10 +14,14 @@ Notebook: [`NBA_Salaries.ipynb`](NBA_Salaries.ipynb)
 - Points per game had the strongest correlation with salary of the stats tested (r = 0.75)
 - The points-only regression had an RMSE of about $8.9 million, so scoring leaves a lot unexplained
 - Players 25 and younger were paid about $6.4 million less relative to their scoring (permutation test p ≈ 0.001; 95% bootstrap CI $4.7 to $8.1 million)
+- By this model, Keyonte George was the most underpaid player (23.6 points per game on $4.28 million) and Paul George the most overpaid (17.3 points per game on $51.67 million)
 
 ![Scatter plot of 2025-26 salary against points per game, with a red regression line](salary_vs_points.png)
 
 Each dot is a player, and the red line is the salary the model predicts from points per game alone. Dots above the line are paid more than their scoring predicts, dots below are paid less.
+
+## Data check
+Checked against Basketball-Reference on Dec 29, 2026: 388 of 397 salaries match exactly.
 
 ## Tools
 Python, babypandas, NumPy, Matplotlib, Google Colab
