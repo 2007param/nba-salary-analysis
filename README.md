@@ -15,6 +15,10 @@ Notebook: [`NBA_Salaries.ipynb`](NBA_Salaries.ipynb)
 - The points-only regression had an RMSE of about $8.9 million, so scoring leaves a lot unexplained
 - Players 25 and younger were paid about $6.4 million less relative to their scoring (permutation test p ≈ 0.001; 95% bootstrap CI $4.7 to $8.1 million)
 
+![Scatter plot of 2025-26 salary against points per game, with a red regression line](salary_vs_points.png)
+
+Each dot is a player, and the red line is the salary the model predicts from points per game alone. Dots above the line are paid more than their scoring predicts, dots below are paid less.
+
 ## Tools
 Python, babypandas, NumPy, Matplotlib, Google Colab
 
